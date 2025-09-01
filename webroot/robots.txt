@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /loadings
+Disallow: /pages/game-console
+Disallow: /withdrawals
+Disallow: /bets
+Disallow: /fights
+Disallow: /transactions

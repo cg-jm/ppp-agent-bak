@@ -1,0 +1,31 @@
+.dark-mode {
+    --fimobile-sidebar: var(--fimobile-theme-color);
+    --fimobile-sidebar-text: #ffffff;
+    --fimobile-sidebar-text-active: #ffffff;
+    --fimobile-card-color: rgba(255, 255, 255, 0.1);
+    --fimobile-card-text: #ffffff;
+    --fimobile-input-color: rgba(0, 0, 0, 0.25);
+    --fimobile-input-bordercolor: rgba(255, 255, 255, 0.1);
+    --fimobile-input-text: #ffffff;
+    --fimobile-theme-color: #0a298d;
+    --fimobile-theme-color-light: rgba(10, 41, 141, 0.5);
+    --fimobile-theme-bordercolor: #041344;
+    --fimobile-theme-text: #ffffff;
+    --fimobile-theme-modal: #0b2783;
+    --fimobile-header: transparent;
+    --fimobile-header-active: #03175a;
+    --fimobile-header-text: #ffffff;
+    --fimobile-footer: #03175a;
+    --fimobile-footer-text: #6683e0;
+    --fimobile-footer-text-active: var(--fimobile-theme-text);
+    --fimobile-page-bg-1: #f5be2f !important;
+    --fimobile-page-bg-2: #e12121 !important;
+    --fimobile-page-text: #000000;
+    --fimobile-page-link: var(--fimobile-theme-color);
+}
+
+main {
+    background: linear-gradient(
+        45deg
+        , var(--fimobile-page-bg-2) 0%, var(--fimobile-page-bg-1) 100%);
+}

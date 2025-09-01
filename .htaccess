@@ -1,0 +1,16 @@
+# Uncomment the following to prevent the httpoxy vulnerability
+# See: https://httpoxy.org/
+<IfModule mod_headers.c>
+#    RequestHeader unset Proxy
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+#    Header always set Content-Security-Policy "default-src https: data: 'unsafe-inline' 'unsafe-eval'"
+#    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-Content-Type-Options "nosniff"
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine on
+    RewriteRule    ^(\.well-known/.*)$ $1 [L]
+    RewriteRule    ^$    webroot/    [L]
+    RewriteRule    (.*) webroot/$1    [L]
+</IfModule>
